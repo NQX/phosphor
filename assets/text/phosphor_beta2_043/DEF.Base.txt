@@ -1,0 +1,31 @@
+:=================================================
+: PHOSPHOR base configuration file
+:   www.rasterwerks.com (C) 2015
+:=================================================
+
+[Paths]
+Path01 = DEFAULT
+
+[Sounds]
+Count = 1
+Sound01 = snd_core
+
+[Actors]
+Count = 1
+Act01 = act_core
+
+[Maps]
+Count = 1
+Map01 = map_dm_acheron_bluffs
+
+[Network]
+ServerIP = 0.0.0.0
+ServerPort = 1626
+UDP = 0
+:LobbyIP = 70.86.88.90
+:LobbyIP = 169.53.25.150
+LobbyIP = 169.53.53.67
+LobbyPort = 10888
+:ScriptPath = http://www.rasterwerks.com/script/
+ScriptPath = http://169.53.25.150/script/
+

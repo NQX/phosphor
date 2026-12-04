@@ -1,0 +1,12 @@
+// Lightbox Definition
+// map: DM Acheron Bluffs
+
+// membername \ position \ rotation \ scale \ blend
+
+END
+
+LightBox_005 \ vector( -1964.80, 348.62, -1850.0 ) \ vector(-90,90,15) \ vector(1,8,35) \ 40
+LightBox_005 \ vector( 1726.25, 348.64, -1750.0 ), -1860.0 ) \ vector(-90,90,15) \ vector(1,8,35) \ 40
+LightBox_005 \ vector( 2036.00, 348.26, 520.0 ) \ vector(-90,90,-15) \ vector(1,8,35) \ 40
+
+END

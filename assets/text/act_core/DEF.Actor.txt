@@ -1,0 +1,164 @@
+[General]
+ActorClassCount = 3
+WeaponTypeCount = 5
+
+[Shared]
+ActorProxy = CollisionProxy_006_Radius20
+PhysicsProxy = CollisionProxy_008_Radius20
+ShadowTex = Shadow_64_feather4
+
+[Actor01]
+Name = MaleA
+Model = MA_BASEMESH_Idle_Rest_003_1F_NT_NG
+Motion = DAT.ActorAnim_MaleA
+OffsetPos = vector(0, 1.2, 0)
+OffsetRot = vector(0, 0, -28)
+Scale = 1.06
+ShadowScale = 72
+SpawnTex = Flarel~6
+SkinCount = 3
+Skin01 = maleA
+Skin02 = maleA_blonde
+Skin03 = maleA_brown
+SkinName01 = Titanium
+SkinName02 = Gunmetal
+SkinName03 = Marine
+WeaponShaderId = 2
+WeaponBoneId = 21
+WPos01 = vector(0, 0, 0)
+WPos02 = vector(0, 8.8, -13.5)
+WPos03 = vector(0, 8.4, -12)
+WPos04 = vector(0, 10.8, -17)
+WPos05 = vector(0, 7.5, -16)
+WRot01 = vector(0, 0, 0)
+WRot02 = vector(15,-70,-90)
+WRot03 = vector(15,-70,-90)
+WRot04 = vector(15,-70,-90)
+WRot05 = vector(15,-70,-90)
+ArmModel = MA_L_arm_003_NT
+
+[Actor02]
+Name = MaleB
+Model = MB_BASEMESH_Idle_Rest_002_1F_NT_NG
+Motion = DAT.ActorAnim_MaleB
+OffsetPos = vector(0, 1.3, 0)
+OffsetRot = vector(0, 0, -28)
+Scale = 1.06
+ShadowScale = 72
+SpawnTex = Flarel~6
+SkinCount = 3
+Skin01 = maleB
+Skin02 = maleB_african
+Skin03 = maleB_white
+SkinName01 = Copper
+SkinName02 = Gold
+SkinName03 = Marine
+WeaponShaderId = 2
+WeaponBoneId = 21
+WPos01 = vector(0, 0, 0)
+WPos02 = vector(0, 8.8, -13.5)
+WPos03 = vector(0, 8.4, -12)
+WPos04 = vector(0, 10.8, -17)
+WPos05 = vector(0, 7.5, -16)
+WRot01 = vector(0, 0, 0)
+WRot02 = vector(15,-70,-90)
+WRot03 = vector(15,-70,-90)
+WRot04 = vector(15,-70,-90)
+WRot05 = vector(15,-70,-90)
+ArmModel = MB_L_arm_003_NT
+
+[Actor03]
+Name = FemaleA
+Model = FA_BASEMESH_Idle_Rest_002_1F_NT_NG
+Motion = DAT.ActorAnim_FemaleA
+OffsetPos = vector(0, 4, 0)
+OffsetRot = vector(0, 0, -28)
+Scale = 1.12
+ShadowScale = 72
+SpawnTex = Flarel~6
+SkinCount = 3
+Skin01 = femaleA
+Skin02 = femaleA_asian
+Skin03 = femaleA_blonde
+SkinName01 = Gunmetal
+SkinName02 = Cherry
+SkinName03 = Marine
+WeaponShaderId = 2
+WeaponBoneId = 22
+WPos01 = vector(0, 0, 0)
+WPos02 = vector(-1, 5.8, -14.2)
+WPos03 = vector(-1, 6, -13)
+WPos04 = vector(-1, 7.5, -16.5)
+WPos05 = vector(-1, 4.4, -16)
+WRot01 = vector(0, 0, 0)
+WRot02 = vector(9,-90,-120)
+WRot03 = vector(9,-90,-120)
+WRot04 = vector(9,-90,-120)
+WRot05 = vector(9,-90,-120)
+ArmModel = FA_L_arm_003_NT
+
+[Weapon01]
+Scale = 1.0
+ArmPos = vector(0,0,0)
+ArmRot = vector(0,0,0)
+FlareTex = null
+FlareZOff = 0
+FlareSize = 1
+FlareInterval = 1.0
+
+[Weapon02]
+Scale = 1.0
+ArmPos = vector( -1.8000, -5.0000, -8.0000 )
+ArmRot = vector( -10.0000, -20.0000, 20.0000 )
+FlareTex = Flarel~6
+FlareZOff = -19.4
+FlareSize = 108
+FlareInterval = 0.1
+
+[Weapon03]
+Scale = 1.0
+ArmPos = vector( -2.4000, -5.0000, -9.0000 )
+ArmRot = vector( -10.0000, -20.0000, 5.0000 )
+FlareTex = CH_FX_Grzeb4_00_sat50
+FlareZOff = -21.4
+FlareSize = 52
+FlareInterval = 0.075
+
+[Weapon04]
+Scale = 1.0
+ArmPos = vector( -2.5000, -8.0000, -5.0000 )
+ArmRot = vector( -20.0000, -25.0000, 0.0000 )
+FlareTex = flare2
+FlareZOff = -22.6
+FlareSize = 100
+FlareInterval = 0.15
+
+[Weapon05]
+Scale = 1.0
+ArmPos = vector( -1.4000, -4.5000, -5.0000 )
+ArmRot = vector( 5.0000, -20.0000, 10.0000 )
+FlareTex = CH_FX_Grzeb7_00_s50
+FlareZOff = -35.4
+FlareSize = 32
+FlareInterval = 0.1
+
+
+[Notes]
+;Pos
+; y is height
+; z is fore/aft
+
+;Rot
+; x is pitch
+; y is rotation of barrel
+; z is yaw at handle
+
+Pivot:
+aligned to muzzle in X, Y directions
+centered in Z (for rotation in pickup item mode)
+
+-- pb1_045 weaponscale * flaresize * actorscale
+put 3.75 * 96 * 0.3
+put 5.5 * 32 * 0.3
+put 5.25 * 64 * 0.3
+put 4.5 * 24 * 0.3

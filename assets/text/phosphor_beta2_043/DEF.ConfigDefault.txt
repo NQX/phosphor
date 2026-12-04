@@ -1,0 +1,159 @@
+:=================================================
+: PHOSPHOR core configuration file
+:   www.rasterwerks.com (C) 2015
+:=================================================
+
+:-------------------------------------------------
+: SETTINGS
+:-------------------------------------------------
+
+[Controls]
+MoveForward = W
+MoveBackward = S
+StrafeLeft = A
+StrafeRight = D
+Jump = SPACE
+Crouch = C
+Walk = SHIFT
+TurnLeft = LEFT
+TurnRight = RIGHT
+LookUp = UP
+LookDown = DOWN
+Fire = MOUSE1
+AltFire = MOUSE2
+NextWeapon = F
+PrevWeapon = G
+Weapon1 = 1
+Weapon2 = 2
+Weapon3 = 3
+Weapon4 = 4
+Weapon5 = 5
+Activate = E
+UseItem = U
+NextItem = I
+PrevItem = O
+Talk = ENTER
+Taunt = T
+MouseSensitivity = 2.50
+InvertMouse = 0
+MouseSmoothing = 1.00
+ViewBob = 5.00
+
+[Video]
+Renderer = directX9
+Resolution = 640x480
+DisplayMode = windowed
+Depthbuffer = 24-bit
+TextureQuality = 4 - high
+ParticleFX = medium
+DecalFX = medium
+CoronaFX = on
+Lightmap = map default
+
+[Audio]
+SoundDevice = DirectSound
+Volume = 8.00
+Mute = 0
+PositionalEffects = 1
+EnableMP3 = 0
+VolumeMP3 = 8.0
+BufferMP3 = 10
+TrackURL1 = mp3/Hard Rock Mix 1 - 01 Blood from a Stone.mp3
+TrackURL2 = mp3/Hard Rock Mix 2 - 09 As It Sleeps.mp3
+TrackURL3 = mp3/Hard Rock Mix 2 - 49 Rock Off The Top.mp3
+TrackURL4 = mp3/Hard Rock Mix 2 - 17 Affliction.mp3
+TrackURL5 = mp3/Hard Rock Mix 2 - 41 Toasted.mp3
+
+[Game]
+PlayerName = Default Player
+Spectator = 0
+PlayerClass = 1 - MaleA
+PlayerSkin = 1 - Titanium
+Bots = 3
+SkillLevel = 5 - Champion
+BotClass = 1 - MaleA
+GameType = Deathmatch
+FragLimit = 10
+TimeLimit = 15 min
+PlayerTags = 1
+
+[Network]
+NetworkMode = None
+ServerIP = 0.0.0.0
+ServerPort = 1626
+UDP = 0
+Password = 
+HostName = 
+HostPassword = 
+HostPublish = 0
+HostMaxPlayer = 4
+
+:-------------------------------------------------
+: SYSTEM
+:-------------------------------------------------
+
+[Application]
+Name = phosphor_beta2
+Build = 000
+Timestamp = 1/01/2009 12:00 AM
+
+[Engine]
+AutoLoadConfig = 0
+
+ShowMenu = P
+ShowConsole = `
+ShowEditor = F12
+ShowStats = BACKSPACE
+Mute = M
+Escape = ESC
+
+:Comments:
+:  internal - in dev mode, editor = F11
+:  in windowed, ShowMenu = Escape
+:  in fullscreen, Escape -> windowed, pause
+
+[Editor]
+PlacementOffset = 39
+NavigationReach = 1200
+
+CamSpeedRotX = 0.2
+CamSpeedMovZ = 2.0
+CamSpeedRotY = 0.2
+CamSpeedMovX = 1.0
+CamSpeedMovY = 1.0
+Key001 = NULL
+Key002 = NULL
+Key003 = NULL
+Key004 = NULL
+Key005 = NULL
+Key006 = NULL
+Key007 = NULL
+Key008 = NULL
+Key009 = NULL
+Key010 = NULL
+
+[Player]
+GroundSpeed = 400
+GroundAccel = 2000
+GroundFriction = 800
+AirSpeed = 400
+AirAccel = 200
+AirFriction = 0
+WaterSpeed = 200
+WaterAccel = 2000
+WaterFriction = 1600
+
+JumpVelocity = 360
+Gravity = 950
+
+CollisionHeight = 39
+CollisionRadius = 21
+BaseEyeHeight = 31
+MaxStepHeight = 25
+ViewBobRate = 1.5
+
+ActivateReach = 120
+MouseKeyTurnFactor = 700
+
+FOV = 68.9975
+

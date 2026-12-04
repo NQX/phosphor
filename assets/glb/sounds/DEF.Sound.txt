@@ -1,0 +1,225 @@
+[SOUND_GENERAL]
+SurfaceCount = 5
+WeaponCount = 5
+ActorCount = 3
+WorldCount = 1
+AnnouncerCount = 1
+
+[SURFACE_01]
+StepCount = 6
+Step01 = Foot_Tile_BootRun01
+Step02 = Foot_Tile_BootRun02
+Step03 = Foot_Tile_BootRun03
+Step04 = Foot_Tile_BootRun04
+Step05 = Foot_Tile_BootRun05
+Step06 = Foot_Tile_BootRun06
+LandCount = 2
+Land01 = Foot_Tile_BootLand1
+Land02 = Foot_Tile_BootLand2
+CollapseCount = 1
+Collapse01 = Bodyfall_Dirt3
+
+[SURFACE_02]
+StepCount = 6
+Step01 = Foot_Dirt2_BootRun07
+Step02 = Foot_Dirt2_BootRun08
+Step03 = Foot_Dirt2_BootRun09
+Step04 = Foot_Dirt2_BootRun10
+Step05 = Foot_Dirt2_BootRun11
+Step06 = Foot_Dirt2_BootRun12
+LandCount = 2
+Land01 = Foot_Dirt2_BootLand1
+Land02 = Foot_Dirt2_BootLand4
+CollapseCount = 2
+Collapse01 = Bodyfall_Dirt1
+Collapse02 = Bodyfall_Dirt2
+
+[SURFACE_03]
+StepCount = 6
+Step01 = Foot_DeepWater_Run01
+Step02 = Foot_DeepWater_Run02
+Step03 = Foot_DeepWater_Run03
+Step04 = Foot_DeepWater_Run04
+Step05 = Foot_DeepWater_Run05
+Step06 = Foot_DeepWater_Run06
+LandCount = 1
+Land01 = Foot_DeepWater_Land1
+CollapseCount = 1
+Collapse01 = Bodyfall_Deepwater4
+
+[SURFACE_04]
+StepCount = 6
+Step01 = Foot_MRoof_BootRun01
+Step02 = Foot_MRoof_BootRun02
+Step03 = Foot_MRoof_BootRun03
+Step04 = Foot_MRoof_BootRun04
+Step05 = Foot_MRoof_BootRun05
+Step06 = Foot_MRoof_BootRun06
+LandCount = 1
+Land01 = Foot_MRoof_BootLand1
+CollapseCount = 1
+Collapse01 = Bodyfall_Hollow_Metal6
+
+[SURFACE_05]
+StepCount = 6
+Step01 = Foot_Metal3_BootRun01
+Step02 = Foot_Metal3_BootRun02
+Step03 = Foot_Metal3_BootRun03
+Step04 = Foot_Metal3_BootRun04
+Step05 = Foot_Metal3_BootRun05
+Step06 = Foot_Metal3_BootRun06
+LandCount = 1
+Land01 = Foot_Metal3_BootLand1
+CollapseCount = 1
+Collapse01 = Bodyfall_Hollow_Metal3
+
+
+[WEAPON_01]
+Fire = 
+EndFire = 
+OutAmmo = 
+Select = 
+ScopeIn = 
+ScopeOut = 
+ScopeHold = 
+MFlight = 
+MImpact = 
+
+[WEAPON_02]
+Fire = Laser_Shot21
+EndFire = Silence
+OutAmmo = Scifi_Beep_NoAmmo_Error1
+Select = LaserRifle_Switch_Select1
+ScopeIn = 
+ScopeOut = 
+ScopeHold = 
+MFlight = 
+MImpact = Laser_Impact07_minus6dB
+
+[WEAPON_03]
+Fire = AssaultRifle_ShotLoop01
+EndFire = AssaultRifle_ShotLoop01_End
+OutAmmo = Gun_Ammo_Pickup08
+Select = Gun_DrawSelect_Weapon16
+ScopeIn = 
+ScopeOut = 
+ScopeHold = 
+MFlight = 
+MImpact = 
+
+:orig
+: AssaultRifle_ShotLoop01
+: AssaultRifle_ShotLoop01_End
+:alt
+: AssaultRifle_ShotLoop02
+
+[WEAPON_04]
+Fire = RocketLauncher_Shot37
+EndFire = Servo_StuddedTiresEngage_300ms_vol200
+OutAmmo = Gun_AmmoOut_Scifi2
+Select = Gun_DrawSelect_Scifi01
+ScopeIn = 
+ScopeOut = 
+ScopeHold = 
+MFlight = Rocket_Missile_Loop20
+MImpact = Explo_Small_02
+
+[WEAPON_05]
+Fire = Gun_Pistol_Shot09
+EndFire = Silence
+OutAmmo = Gun_Ammo_Pickup06
+Select = Gun_DrawSelect_Weapon13
+ScopeIn = Servo_Zoom_Loop01
+ScopeOut = Servo_Zoom_Loop02
+ScopeHold = Silence
+MFlight = 
+MImpact = 
+
+[ACTOR_01]
+Spawn = Amb_Scifi_Energy_Loop51_25s
+JumpCount = 4
+Jump01 = Male_LS_A_AttackGrunt01
+Jump02 = Male_LS_A_AttackGrunt02
+Jump03 = Male_LS_A_AttackGrunt03
+Jump04 = Male_LS_A_AttackGrunt04
+GruntCount = 4
+Grunt01 = Male_LS_A_HurtGrunt01
+Grunt02 = Male_LS_A_HurtGrunt02
+Grunt03 = Male_LS_A_HurtGrunt03
+Grunt04 = Male_LS_A_HurtGrunt04
+DeathCount = 2
+Death01 = Male_LS_A_PainScream02
+Death02 = Male_LS_A_PainScream03
+TauntCount = 2
+Taunt01 = Male_Laugh02
+Taunt02 = Male_Laugh03
+
+[ACTOR_02]
+Spawn = Amb_Scifi_Energy_Loop51_25s
+JumpCount = 4
+Jump01 = Male_LS_B_AttackGrunt01
+Jump02 = Male_LS_B_AttackGrunt02
+Jump03 = Male_LS_B_AttackGrunt03
+Jump04 = Male_LS_B_AttackGrunt04
+GruntCount = 4
+Grunt01 = Male_LS_B_HurtPunch02
+Grunt02 = Male_LS_B_HurtPunch03
+Grunt03 = Male_LS_B_HurtPunch04
+Grunt04 = Male_LS_B_HurtPunch05
+DeathCount = 2
+Death01 = Male_LS_B_Death01
+Death02 = Male_LS_B_Death02
+TauntCount = 2
+Taunt01 = Male_LS_B_Laugh01
+Taunt02 = Male_LS_B_Laugh02
+
+[ACTOR_03]
+Spawn = Amb_Scifi_Energy_Loop51_25s
+JumpCount = 4
+Jump01 = Female_LS_A_AttackGrunt01
+Jump02 = Female_LS_A_AttackGrunt02
+Jump03 = Female_LS_A_AttackGrunt05
+Jump04 = Female_LS_A_AttackGrunt07
+GruntCount = 4
+Grunt01 = Female_LS_A_HurtGrunt01
+Grunt02 = Female_LS_A_HurtGrunt02
+Grunt03 = Female_LS_A_HurtGrunt05
+Grunt04 = Female_LS_A_HurtGrunt06
+DeathCount = 2
+Death01 = Female_LS_A_Death01
+Death02 = Female_LS_A_Death02
+TauntCount = 2
+Taunt01 = Female_LS_A_Laugh01
+Taunt02 = Female_LS_A_Laugh02
+
+[ACTOR_03.LS_D]
+Spawn = Amb_Scifi_Energy_Loop51_25s
+JumpCount = 4
+Jump01 = Female_LS_D_AttackGrunt01
+Jump02 = Female_LS_D_AttackGrunt02
+Jump03 = Female_LS_D_AttackGrunt03
+Jump04 = Female_LS_D_AttackGrunt04
+GruntCount = 4
+Grunt01 = Female_LS_D_HurtPunch01
+Grunt02 = Female_LS_D_HurtPunch02
+Grunt03 = Female_LS_D_HurtPunch03
+Grunt04 = Female_LS_D_HurtPunch04
+DeathCount = 2
+Death01 = Female_LS_D_PainScream01
+Death02 = Female_LS_D_PainScream02
+TauntCount = 2
+Taunt01 = Female_LS_D_Laugh04
+Taunt02 = Female_LS_D_Laugh05
+
+[WORLD_01]
+Ambient = 
+Music = 
+JumpPad = JumpPad_Launch01
+LiftStart = Lift_LargePlatformStart01
+LiftLoop = Lift_LargePlatformLoop10
+LiftEnd = Lift_LargePlatformStop06
+
+[ANNOUNCER_01]
+Headshot = 
+StartMatch =
+EndMatch = 

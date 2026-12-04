@@ -1,0 +1,23 @@
+// Corona Definition
+// map: DM Acheron Bluffs
+
+// bitmap \ scale \ maxblend \ position
+
+// stream bridge
+Corona.3 \ 1.6 \ 100.0 \ vector( 740.47, 228.00, -1099.83 )
+Corona.3 \ 1.6 \ 100.0 \ vector( -312.01, 228.00, -1288.16 )
+// stream lift
+Corona.3 \ 1.6 \ 100.0 \ vector( -239.86, -268.83, -1980.71 )
+
+// bunker 
+Corona.3 \ 1.6 \ 100.0 \ vector( -2000.00, 228.00, 100.00 )
+
+// canyon
+Corona.3 \ 1.8 \ 80.0 \ vector( 935.00, 228.00, 2050.00 )
+Corona.3 \ 1.8 \ 80.0 \ vector( -520.00, 228.00, 1550.00 )
+
+// sun
+// sun_haze01_00000 \ 3.0 \ 100.0 \ vector( -274.3200, 1.25933e3, 191.6250 )
+// sun target = vector(-0.148 ,-18.197 , 4.64) * 15
+
+END

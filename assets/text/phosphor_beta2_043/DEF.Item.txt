@@ -1,0 +1,160 @@
+[ITEM_GENERAL]
+HealthCount = 2
+AmmoCount = 5
+WeaponCount = 5
+
+[HEALTH_01]
+Name = H_Health
+Member = Cross_002
+Model = default
+PickUpSound = Health_Powerup
+Offset = vector(0,8,0)
+Scale = 1.0
+RotSpeed = 90
+Radius = 60
+ReSpawn = 20
+Value = 20
+DisplayName = a Health Pack 
+
+[HEALTH_02]
+Name = H_Armor
+Member = Shield_004
+Model = default
+PickUpSound = Pickup_Armour01
+Offset = vector(0,12,0)
+Scale = 1.2
+RotSpeed = 90
+Radius = 60
+ReSpawn = 30
+Value = 100
+DisplayName = Armor Enhancement
+
+[AMMO_01]
+Name = A_Null
+Member = null
+Model = default
+PickUpSound = silence
+Offset = vector(0,0,0)
+Scale = 1.0
+RotSpeed = 0
+Radius = 0
+ReSpawn = 0
+Value = 0
+DisplayName = null
+
+[AMMO_02]
+Name = A_PulseG
+Member = Ammo_002_pulse
+Model = default
+PickUpSound = Pickup_Ammo01
+Offset = vector(0,5,0)
+Scale = 0.9
+RotSpeed = 90
+Radius = 60
+ReSpawn = 20
+Value = 25
+DisplayName = a Pulse Cell
+
+[AMMO_03]
+Name = A_MachineG
+Member = Ammo_002_bullet
+Model = default
+PickUpSound = Pickup_Ammo01
+Offset = vector(0,5,0)
+Scale = 0.9
+RotSpeed = 90
+Radius = 60
+ReSpawn = 20
+Value = 50
+DisplayName = a Machine Gun Magazine
+
+[AMMO_04]
+Name = A_RocketL
+Member = Ammo_002_rocket
+Model = default
+PickUpSound = Pickup_Ammo01
+Offset = vector(0,5,0)
+Scale = 0.9
+RotSpeed = 90
+Radius = 60
+ReSpawn = 20
+Value = 10
+DisplayName = a Rocket Pack
+
+[AMMO_05]
+Name = A_SniperR
+Member = Ammo_002_sniper
+Model = default
+PickUpSound = Pickup_Ammo01
+Offset = vector(0,5,0)
+Scale = 0.9
+RotSpeed = 90
+Radius = 60
+ReSpawn = 20
+Value = 10
+DisplayName = Sniper Rifle Bullets
+
+[WEAPON_01]
+Name = W_Null
+Member = null
+Model = default
+PickUpSound = silence
+Offset = vector(0,0,0)
+Scale = 1.0
+RotSpeed = 0
+Radius = 0
+ReSpawn = 0
+Value = 0
+DisplayName = null
+
+[WEAPON_02]
+Name = W_PulseG
+Member = gun_pulse_final_005
+Model = default
+PickUpSound = Gun_Weapon_Pickup20
+Offset = vector(0,16,0)
+Scale = 1.0
+RotSpeed = 45
+Radius = 60
+ReSpawn = 25
+Value = 60
+DisplayName = the Pulse Gun
+
+[WEAPON_03]
+Name = W_MachineG
+Member = gun_machine_final_003
+Model = default
+PickUpSound = Gun_Weapon_Pickup20
+Offset = vector(0,16,0)
+Scale = 1.0
+RotSpeed = 45
+Radius = 60
+ReSpawn = 25
+Value = 80
+DisplayName = the Machine Gun
+
+[WEAPON_04]
+Name = W_RocketL
+Member = gun_rocket_final_004
+Model = default
+PickUpSound = Gun_Weapon_Pickup20
+Offset = vector(0,16,0)
+Scale = 1.0
+RotSpeed = 45
+Radius = 60
+ReSpawn = 25
+Value = 15
+DisplayName = the Rocket Launcher
+
+[WEAPON_05]
+Name = W_SniperR
+Member = gun_sniper_final_006
+Model = default
+PickUpSound = Gun_Weapon_Pickup20
+Offset = vector(0,16,0)
+Scale = 1.0
+RotSpeed = 45
+Radius = 60
+ReSpawn = 25
+Value = 20
+DisplayName = the Sniper Rifle

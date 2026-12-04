@@ -1,0 +1,2 @@
+*  This setting takes effect the next time the game is loaded
+** In FULLSCREEN display mode, press P to pause game, or press ESC to return to WINDOWED display mode.

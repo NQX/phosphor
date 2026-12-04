@@ -1,0 +1,6 @@
+model("MAP_FanRampHelper")
+vector( -5.00, -239.00, 170.00 )
+vector( 110.00, -0.00, 0.00 )
+vector( 160.00, 40.00, 100.00 )
+shader("DefaultShader")
+texture("DefaultTexture")

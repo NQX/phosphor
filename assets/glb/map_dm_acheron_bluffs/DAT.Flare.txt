@@ -1,0 +1,29 @@
+// Lens Flare Definition
+// map: DM Acheron Bluffs
+
+// emitter position \ blend factor \ blend time \ length factor
+
+vector( -1.59175e4, 9.31514e3, -5.26100e3 ) \ 0.0055 \ 0.25 \ 0.12 
+
+// bitmap \ scale \ maxblend \ offset
+
+// sub-flares
+sun05 \ 3.0 \ 90 \ -4
+sun02 \ 2.0 \ 80 \ 5
+sun03 \ 1.5 \ 80 \ 7
+sun04 \ 2.0 \ 80 \ 10.5
+sun05 \ 2.0 \ 80 \ 11.5
+sun06 \ 2.0 \ 80 \ 13.5
+sun03 \ 2.0 \ 60 \ 15
+
+// primary flare
+sun_haze01_00000 \ 4.8 \ 90.0 \ 0
+
+END
+
+NOTES:
+sun location (from 3dsmax scene)
+ = vector(-12400, 7200, -4120)
+
+put vector( -16000.50, 9363.71, -5288.43 ).getNormalized() * (vector( -16000.50, 9363.71, -5288.43 ).magnitude - 100)
+vector( -1.59175e4, 9.31514e3, -5.26100e3 )

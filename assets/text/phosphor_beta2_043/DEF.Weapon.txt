@@ -1,0 +1,136 @@
+[WEAPON_GENERAL]
+Count = 5
+
+[WEAPON_01]
+NAME = W_Null
+MEM = NULL
+MOD = NULL
+SUBCNT = 0
+SUBMOD1 = NULL
+POS = vector(0,0,0)
+ROT = vector(0,0,0)
+SCALE = 1.0
+SWITCH = 0.0
+BOBFACTOR = 0.0
+RECOIL = [vector(0,0,0), vector(0,0,0)]
+RETURN = [0, 0]
+CAMSHAKE = [vector(0,0,0), vector(0,0,0), 0, 0]
+FIREPOS = vector(0,0,0)
+FIREFLARE = NULL
+FIRELIGHT = rgb(0,0,0)
+FLARESCALE = 1.0
+FLAREDURATION = 0
+CROSSHAIR = crosshair_none
+FIRE = 1.00
+AIMERROR = 0.0
+MAXAMMO = 0
+DEFAMMO = 0
+
+[WEAPON_02]
+NAME = PulseGun
+MEM = gun_pulse_final_005
+MOD = Gun_Pulse
+SUBCNT = 0
+SUBMOD1 = NULL
+POS = vector(6,-8,-19)
+ROT = vector(4,0,8)
+SCALE = 0.3
+SWITCH = 0.25
+BOBFACTOR = 0.9850
+RECOIL = [vector(0,0,1), vector(0,0,0)]
+RETURN = [12, 0]
+CAMSHAKE = [vector(0,0,0), vector(0,0,0.4), 1000, 0.08]
+FIREPOS = vector(0,0,-19.4)
+FIREFLARE = Flarel~6
+FIRELIGHT = rgb(64,64,224)
+FLARESCALE = 24.0
+FLAREDURATION = 0.1
+CROSSHAIR = crosshair_pulse
+FIRE = 0.25
+AIMERROR = 2.0
+MAXAMMO = 200
+DEFAMMO = 60
+
+[WEAPON_03]
+NAME = MachineGun
+MEM = gun_machine_final_003
+MOD = Gun_Machine
+SUBCNT = 0
+SUBMOD1 = NULL
+POS = vector(6,-8,-18)
+ROT = vector(4,0,6)
+SCALE = 0.3
+SWITCH = 0.25
+BOBFACTOR = 0.9800
+RECOIL = [vector(0,0,1.5), vector(0,0,0)]
+RETURN = [12, 0]
+CAMSHAKE = [vector(0,0,0), vector(0,0,2), 1600, 0.04]
+FIREPOS = vector(0,0,-21.4)
+FIREFLARE = CH_FX_Grzeb7_00_s50
+FIRELIGHT = rgb(224,128,64)
+FLARESCALE = 16.0
+FLAREDURATION = 0.05
+CROSSHAIR = crosshair_machine
+FIRE = 0.10
+AIMERROR = 4.0
+MAXAMMO = 200
+DEFAMMO = 80
+
+[WEAPON_04]
+NAME = RocketLauncher
+MEM = gun_rocket_final_004_2
+MOD = Gun_Rocket
+SUBCNT = 1
+SUBMOD1 = Gun_Rocket_Mag
+POS = vector(8,-5,-19)
+ROT = vector(4,6,6)
+SCALE = 0.3
+SWITCH = 0.25
+BOBFACTOR = 0.9750
+RECOIL = [vector(0,0,4), vector(2,0,0)]
+RETURN = [8, 10]
+CAMSHAKE = [vector(0,0,0), vector(0,0,4), 800, 0.2]
+FIREPOS = vector(0,0,-22.6)
+FIREFLARE = flare2
+FIRELIGHT = rgb(250,64,64)
+FLARESCALE = 24.0
+FLAREDURATION = 0.2
+CROSSHAIR = crosshair_rocket
+FIRE = 0.85
+AIMERROR = 2.5
+MAXAMMO = 50
+DEFAMMO = 15
+
+[WEAPON_05]
+NAME = SniperRifle
+MEM = gun_sniper_final_006
+MOD = Gun_Sniper
+SUBCNT = 0
+SUBMOD1 = NULL
+POS = vector(7,-6,-24)
+ROT = vector(0,0,4)
+SCALE = 0.3
+SWITCH = 0.25
+BOBFACTOR = 0.9800
+RECOIL = [vector(0,0,2), vector(8,0,0)]
+RETURN = [8, 10]
+CAMSHAKE = [vector(0,0,0), vector(0,0,2), 1200, 0.1]
+FIREPOS = vector(0,0,-35.4)
+FIREFLARE = mf_de_fpv00_00
+FIRELIGHT = rgb(224,224,224)
+FLARESCALE = 4.0
+FLAREDURATION = 0.1
+CROSSHAIR = crosshair_rifle
+FIRE = 0.75
+AIMERROR = 0.75
+MAXAMMO = 50
+DEFAMMO = 20
+
+[DEBUG]
+cweapon.plposition[cweapon.pcuridx]
+cweapon.plrotation[cweapon.pcuridx]
+
+1. weapon models should be created with pivots
+   at origin.
+2. for now, submodels should be position at
+   origin also

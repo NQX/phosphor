@@ -1,0 +1,74 @@
+PHOSPHOR BETA - phosphor_beta2_043.dir 2/25/2015 1:12 AM - 100% complete
+ 
+Loading engine
+loading file: base.ini
+loading module: snd_core.cst
+loading module: act_core.cst
+loading module: map_dm_acheron_bluffs.cst
+ 
+Initializing engine:
+dataparser
+fileio
+config
+system info
+input
+game
+server
+command
+physics
+sound
+engine
+map
+world
+navigation
+editor
+camera
+overlay
+weapons
+missiles.....
+player
+items
+network
+demo
+physics
+ 
+initializing scene
+initializing editor
+initializing camera
+initializing overlay..
+loading items
+loading missiles..............................................................
+loading weapons.....
+initializing actor manager.................................
+initializing player
+loading bots
+loading netplayers
+ 
+Loading map:
+name: DM Acheron Bluffs
+loading lightmaps.........................
+loading level map.........................
+building world............................................
+initializing navigation ai.....................
+initializing mapscript............
+map loading complete
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,61 @@
+: MAP-specific shader definitions
+
+[PlayerArm]
+Shininess = 10
+Emissive = rgb( 64, 64, 64 )
+Ambient = rgb( 0, 0, 0 )
+Diffuse = rgb( 180, 180, 180 )
+Specular = rgb( 0, 0, 0 )
+useDiffuseWithTexture = 1
+
+[PlayerWeapon]
+Shininess = 10
+Emissive = rgb( 64, 64, 64 )
+Ambient = rgb( 0, 0, 0 )
+Diffuse = rgb( 200, 200, 200 )
+Specular = rgb( 0, 0, 0 )
+useDiffuseWithTexture = 1
+
+[ActorModel]
+Shininess = 10
+Emissive = rgb( 120, 120, 120 )
+Ambient = rgb( 0, 0, 0 )
+Diffuse = rgb( 220, 220, 220 )
+Specular = rgb( 0, 0, 0 )
+useDiffuseWithTexture = 1
+
+[ActorWeapon]
+Shininess = 10
+Emissive = rgb( 100, 100, 100 )
+Ambient = rgb( 0, 0, 0 )
+Diffuse = rgb( 200, 200, 200 )
+Specular = rgb( 0, 0, 0 )
+useDiffuseWithTexture = 1
+
+
+[NOTES]
+
+Weapon Model defaults (all):
+Shininess = 10
+Emissive = rgb( 120, 120, 120 )
+Ambient  = rgb( 150, 150, 150 )
+Diffuse  = rgb( 150, 150, 150 )
+Specular = rgb( 0, 0, 0 )
+useDiffuseWithTexture = 0
+
+Actor Model defaults (maleA, maleB):
+Shininess = 10
+Emissive = rgb( 75, 75, 75 )
+Ambient = rgb( 150, 150, 150 )
+Diffuse = rgb( 150, 150, 150 )
+Specular = rgb( 0, 0, 0 )
+useDiffuseWithTexture = 0
+
+Actor Model defaults (femaleA):
+Shininess = 10
+Emissive = rgb( 89, 89, 89 )
+Ambient = rgb( 150, 150, 150 )
+Diffuse = rgb( 150, 150, 150 )
+Specular = rgb( 0, 0, 0 )
+useDiffuseWithTexture = 0
+

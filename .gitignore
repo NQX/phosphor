@@ -1,7 +1,7 @@
-# original game files and everything extracted from them (not for a public repo)
+# original game files (not for any repo; assets/ is in the private repo only)
 decompiled/
 game-data/
-assets/
+
 
 node_modules/
 dist/

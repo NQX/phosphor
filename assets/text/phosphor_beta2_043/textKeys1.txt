@@ -1,0 +1,11 @@
+Move Forward
+Move Backward
+Strafe Left
+Strafe Right
+Jump
+Crouch
+Walk
+Turn Left
+Turn Right
+Look Up
+Look Down

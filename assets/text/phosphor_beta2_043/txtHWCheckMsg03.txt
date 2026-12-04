@@ -1,0 +1,15 @@
+ACTIVE 3D RENDERER: directX7_0 (hardware)
+
+Video Hardware:
+Vendor:  NVIDIA Corporation
+Model:   NVIDIA GeForce4 Ti 4400
+Version: 6.13.10.4109
+
+
+Shockwave has detected that your 3D renderer is currently set
+to DirectX 7.  The recommended renderer for your video hardware is OpenGL.  
+
+Please right-click (option-click in MacOS) anywhere on the
+screen, go to 3D Renderer, and select:
+
+Always Use Hardware - OpenGL

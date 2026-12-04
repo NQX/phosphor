@@ -1,0 +1,14 @@
+// JumpPad Definition
+// map: DM Acheron Bluffs
+
+// texture \ position \ rotation \ scale \ spring \ direction
+
+// fan room
+si_fi_13C \ vector( 0.00, -230.00, 300.00 ) \ vector(90,0,0) \ 140.0 \ 1000 \ vector(335,0,0)
+
+// canyon
+si_fi_13C \ vector( -618.00, 10, 1700.00 ) ) \ vector(90,0,0) \ 140.0 \ 840 \ vector(900,0,0)
+si_fi_13C \ vector( 1035.00, 10, 1900.00 ) \ vector(90,0,0) \ 140.0 \ 840 \ vector(-900,0,0)
+
+END
+

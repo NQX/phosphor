@@ -1,0 +1,84 @@
+[MAP]
+DisplayName = DM Acheron Bluffs
+AuthorName = Rasterwerks
+
+BaseMap = map_dm_cliffs_150_wrl
+BaseBrightness = 100
+BaseMapEmissive = rgb(40,40,40)
+BaseMapAmbient  = rgb(160,160,160)
+BaseMapDiffuse  = rgb(160,160,160)
+BaseMapSpecular = rgb(0,0,0)
+
+LightMap = map_dm_cliffs_150_wrl_lm
+LightMapUsePreCalc = 1
+LightMapUseBitmap = 1
+:LightMapMode = #NONE
+LightMapMode = #SHADOWMAP
+:LightMapMode = #LIGHTMAP
+:LightMapMode = #SHADOWLIGHTMAP
+LightMapModeShadowBlend = 85
+LightMapModeLightBlend = 30
+LightMapModeShadowLightBlend = [80, 20]
+
+TexLayerShift = 1
+
+Scale = 1.0
+Position = vector(0,0,0)
+Rotation = vector(0,0,0)
+PreservePosition = 1
+PreserveRotation = 1
+
+DefaultBotCount = 0
+
+[ENGINE]
+;0 = off, 1 = 3D, 2 = QT
+VidTex = 0
+VidTexModCount = 1
+VidTexMod01 = MAPSTC_01
+
+[NAV]
+NavNodeDefName = NAV.dm_acheron_bluffs
+ZoneGraphName = ZON.dm_acheron_bluffs
+PlacementOffset = 39
+NavigationReach = 600
+BinSpacePosNW = vector(-3400, 640,-3400)
+BinSpacePosSE = vector( 3400,-640, 3400)
+BinSpaceResX = 16
+BinSpaceResY = 3
+BinSpaceResZ = 16
+
+[GAME]
+AudibleFallHeight = 16
+FatalFallHeight = 10000
+:FatalFallHeight = 1200
+
+[SURFACE]
+:surfaces defined by shader name
+SurfaceCount = 5
+
+:undefined surfaces (using tile footstep)
+Surface01 = ["DEFAULT"]
+:grass, rock, stream bed
+Surface02 = ["vmtl05", "vmtl25", "vmtl24"]
+:water
+Surface03 = ["surf_water"]
+:rivet metal floor, large passage floor, bunker armor, ramp chute
+Surface04 = ["vmtl06", "vmtl12", "vmtl14", "vmtl19"]
+:lift platform, yellow hazard strip catwalk, dark mesh, jumppad edge
+Surface05 = ["si_fi_50", "vmtl02", "vmtl09", "si_fi_36d"]
+
+[SOUND]
+:cSoundSys.ReadSoundDefinition_Map()
+PositionalDistanceMax = 2400
+PositionalLevelLow = 16
+ZoneCount = 5
+ZoneAmb01 = Amb_TropicalForestLoop4
+ZonePos01 = 0
+ZoneAmb02 = Wind_Loop05_p4dB
+ZonePos02 = [vector(270,-60,1800), 1600, 64]
+ZoneAmb03 = Water_CaveDripLoop2
+ZonePos03 = [vector(1300,-500,800), 1800, 64]
+ZoneAmb04 = Fan_LargeLoop10_p4dB
+ZonePos04 = [vector(0,250,300), 1200, 64]
+ZoneAmb05 = Scifi_DomeShield_Loop2
+ZonePos05 = [vector(-2140, 610, 875), 700, 32]

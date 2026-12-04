@@ -1,0 +1,9 @@
+Fire
+Alternate Fire
+Next Weapon
+Previous Weapon
+Weapon 1
+Weapon 2
+Weapon 3
+Weapon 4
+Weapon 5

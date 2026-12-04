@@ -1,0 +1,488 @@
+{
+ "Amb_Scifi_Energy_Loop51_25s": {
+  "duration": 2.5007,
+  "loop": false
+ },
+ "Amb_TropicalForestLoop4": {
+  "duration": 5.2359,
+  "loop": true,
+  "loopEnd": 5.23594,
+  "loopStart": 0.0
+ },
+ "AssaultRifle_ShotLoop01": {
+  "duration": 1.0934,
+  "loop": false
+ },
+ "AssaultRifle_ShotLoop01_End": {
+  "duration": 2.3446,
+  "loop": false
+ },
+ "Beep_TextScroll4": {
+  "duration": 0.13,
+  "loop": false
+ },
+ "Beep_TextScroll4_vol2X": {
+  "duration": 0.13,
+  "loop": false
+ },
+ "Bodyfall_Deepwater4": {
+  "duration": 1.28,
+  "loop": false
+ },
+ "Bodyfall_Dirt1": {
+  "duration": 0.7561,
+  "loop": false
+ },
+ "Bodyfall_Dirt2": {
+  "duration": 0.9054,
+  "loop": false
+ },
+ "Bodyfall_Dirt3": {
+  "duration": 1.2866,
+  "loop": false
+ },
+ "Bodyfall_Hollow_Metal3": {
+  "duration": 1.3786,
+  "loop": false
+ },
+ "Bodyfall_Hollow_Metal6": {
+  "duration": 1.4513,
+  "loop": false
+ },
+ "Explo_Small_02": {
+  "duration": 2.035,
+  "loop": false
+ },
+ "Fan_LargeLoop10_p4dB": {
+  "duration": 1.7762,
+  "loop": true,
+  "loopEnd": 1.77619,
+  "loopStart": 0.0
+ },
+ "Female_LS_A_AttackGrunt01": {
+  "duration": 0.5328,
+  "loop": false
+ },
+ "Female_LS_A_AttackGrunt02": {
+  "duration": 0.4266,
+  "loop": false
+ },
+ "Female_LS_A_AttackGrunt05": {
+  "duration": 0.4577,
+  "loop": false
+ },
+ "Female_LS_A_AttackGrunt07": {
+  "duration": 0.4926,
+  "loop": false
+ },
+ "Female_LS_A_Death01": {
+  "duration": 0.9232,
+  "loop": false
+ },
+ "Female_LS_A_Death02": {
+  "duration": 0.7315,
+  "loop": false
+ },
+ "Female_LS_A_HurtGrunt01": {
+  "duration": 0.3391,
+  "loop": false
+ },
+ "Female_LS_A_HurtGrunt02": {
+  "duration": 0.3451,
+  "loop": false
+ },
+ "Female_LS_A_HurtGrunt05": {
+  "duration": 0.2995,
+  "loop": false
+ },
+ "Female_LS_A_HurtGrunt06": {
+  "duration": 0.3552,
+  "loop": false
+ },
+ "Female_LS_A_Laugh01": {
+  "duration": 1.4542,
+  "loop": false
+ },
+ "Female_LS_A_Laugh02": {
+  "duration": 0.7354,
+  "loop": false
+ },
+ "Foot_DeepWater_Land1": {
+  "duration": 1.4293,
+  "loop": false
+ },
+ "Foot_DeepWater_Run01": {
+  "duration": 0.9813,
+  "loop": false
+ },
+ "Foot_DeepWater_Run02": {
+  "duration": 1.12,
+  "loop": false
+ },
+ "Foot_DeepWater_Run03": {
+  "duration": 1.0293,
+  "loop": false
+ },
+ "Foot_DeepWater_Run04": {
+  "duration": 1.032,
+  "loop": false
+ },
+ "Foot_DeepWater_Run05": {
+  "duration": 1.104,
+  "loop": false
+ },
+ "Foot_DeepWater_Run06": {
+  "duration": 1.1147,
+  "loop": false
+ },
+ "Foot_Dirt2_BootLand1": {
+  "duration": 0.5779,
+  "loop": false
+ },
+ "Foot_Dirt2_BootLand4": {
+  "duration": 0.54,
+  "loop": false
+ },
+ "Foot_Dirt2_BootRun07": {
+  "duration": 0.9726,
+  "loop": false
+ },
+ "Foot_Dirt2_BootRun08": {
+  "duration": 1.0411,
+  "loop": false
+ },
+ "Foot_Dirt2_BootRun09": {
+  "duration": 0.9617,
+  "loop": false
+ },
+ "Foot_Dirt2_BootRun10": {
+  "duration": 1.0128,
+  "loop": false
+ },
+ "Foot_Dirt2_BootRun11": {
+  "duration": 0.9969,
+  "loop": false
+ },
+ "Foot_Dirt2_BootRun12": {
+  "duration": 1.0427,
+  "loop": false
+ },
+ "Foot_MRoof_BootLand1": {
+  "duration": 1.4859,
+  "loop": false
+ },
+ "Foot_MRoof_BootRun01": {
+  "duration": 0.4528,
+  "loop": false
+ },
+ "Foot_MRoof_BootRun02": {
+  "duration": 0.4403,
+  "loop": false
+ },
+ "Foot_MRoof_BootRun03": {
+  "duration": 0.4586,
+  "loop": false
+ },
+ "Foot_MRoof_BootRun04": {
+  "duration": 0.4347,
+  "loop": false
+ },
+ "Foot_MRoof_BootRun05": {
+  "duration": 0.4702,
+  "loop": false
+ },
+ "Foot_MRoof_BootRun06": {
+  "duration": 0.4239,
+  "loop": false
+ },
+ "Foot_Metal3_BootLand1": {
+  "duration": 0.5044,
+  "loop": false
+ },
+ "Foot_Metal3_BootRun01": {
+  "duration": 0.5908,
+  "loop": false
+ },
+ "Foot_Metal3_BootRun02": {
+  "duration": 0.7258,
+  "loop": false
+ },
+ "Foot_Metal3_BootRun03": {
+  "duration": 0.8061,
+  "loop": false
+ },
+ "Foot_Metal3_BootRun04": {
+  "duration": 0.7033,
+  "loop": false
+ },
+ "Foot_Metal3_BootRun05": {
+  "duration": 0.6359,
+  "loop": false
+ },
+ "Foot_Metal3_BootRun06": {
+  "duration": 0.7332,
+  "loop": false
+ },
+ "Foot_Tile_BootLand1": {
+  "duration": 0.6354,
+  "loop": false
+ },
+ "Foot_Tile_BootLand2": {
+  "duration": 0.34,
+  "loop": false
+ },
+ "Foot_Tile_BootRun01": {
+  "duration": 0.9944,
+  "loop": false
+ },
+ "Foot_Tile_BootRun02": {
+  "duration": 0.9961,
+  "loop": false
+ },
+ "Foot_Tile_BootRun03": {
+  "duration": 1.138,
+  "loop": false
+ },
+ "Foot_Tile_BootRun04": {
+  "duration": 0.9989,
+  "loop": false
+ },
+ "Foot_Tile_BootRun05": {
+  "duration": 0.9885,
+  "loop": false
+ },
+ "Foot_Tile_BootRun06": {
+  "duration": 1.0092,
+  "loop": false
+ },
+ "Gun_AmmoOut_Scifi2": {
+  "duration": 1.2068,
+  "loop": false
+ },
+ "Gun_Ammo_Pickup06": {
+  "duration": 0.2724,
+  "loop": false
+ },
+ "Gun_Ammo_Pickup08": {
+  "duration": 0.1136,
+  "loop": false
+ },
+ "Gun_DrawSelect_Scifi01": {
+  "duration": 1.0737,
+  "loop": false
+ },
+ "Gun_DrawSelect_Weapon13": {
+  "duration": 0.6983,
+  "loop": false
+ },
+ "Gun_DrawSelect_Weapon16": {
+  "duration": 1.0424,
+  "loop": false
+ },
+ "Gun_Pistol_Shot09": {
+  "duration": 1.0142,
+  "loop": false
+ },
+ "Gun_Weapon_Pickup20": {
+  "duration": 0.526,
+  "loop": false
+ },
+ "Health_Powerup": {
+  "duration": 1.2272,
+  "loop": false
+ },
+ "JumpPad_Launch01": {
+  "duration": 1.9158,
+  "loop": false
+ },
+ "LaserRifle_Switch_Select1": {
+  "duration": 0.7154,
+  "loop": false
+ },
+ "Laser_Impact07_minus6dB": {
+  "duration": 0.6707,
+  "loop": false
+ },
+ "Laser_Shot21": {
+  "duration": 0.8307,
+  "loop": false
+ },
+ "Lift_LargePlatformLoop10": {
+  "duration": 1.4359,
+  "loop": true,
+  "loopEnd": 1.4359,
+  "loopStart": 0.0
+ },
+ "Lift_LargePlatformStart01": {
+  "duration": 0.5147,
+  "loop": false
+ },
+ "Lift_LargePlatformStop06": {
+  "duration": 1.1325,
+  "loop": false
+ },
+ "Male_LS_A_AttackGrunt01": {
+  "duration": 0.4592,
+  "loop": false
+ },
+ "Male_LS_A_AttackGrunt02": {
+  "duration": 0.5146,
+  "loop": false
+ },
+ "Male_LS_A_AttackGrunt03": {
+  "duration": 0.3985,
+  "loop": false
+ },
+ "Male_LS_A_AttackGrunt04": {
+  "duration": 0.3772,
+  "loop": false
+ },
+ "Male_LS_A_HurtGrunt01": {
+  "duration": 0.3359,
+  "loop": false
+ },
+ "Male_LS_A_HurtGrunt02": {
+  "duration": 0.444,
+  "loop": false
+ },
+ "Male_LS_A_HurtGrunt03": {
+  "duration": 0.4936,
+  "loop": false
+ },
+ "Male_LS_A_HurtGrunt04": {
+  "duration": 0.5619,
+  "loop": false
+ },
+ "Male_LS_A_PainScream02": {
+  "duration": 0.7085,
+  "loop": false
+ },
+ "Male_LS_A_PainScream03": {
+  "duration": 0.6452,
+  "loop": false
+ },
+ "Male_LS_B_AttackGrunt01": {
+  "duration": 0.3665,
+  "loop": false
+ },
+ "Male_LS_B_AttackGrunt02": {
+  "duration": 0.3625,
+  "loop": false
+ },
+ "Male_LS_B_AttackGrunt03": {
+  "duration": 0.5994,
+  "loop": false
+ },
+ "Male_LS_B_AttackGrunt04": {
+  "duration": 0.4497,
+  "loop": false
+ },
+ "Male_LS_B_Death01": {
+  "duration": 1.0258,
+  "loop": false
+ },
+ "Male_LS_B_Death02": {
+  "duration": 0.6543,
+  "loop": false
+ },
+ "Male_LS_B_HurtPunch02": {
+  "duration": 0.4969,
+  "loop": false
+ },
+ "Male_LS_B_HurtPunch03": {
+  "duration": 0.3642,
+  "loop": false
+ },
+ "Male_LS_B_HurtPunch04": {
+  "duration": 0.3724,
+  "loop": false
+ },
+ "Male_LS_B_HurtPunch05": {
+  "duration": 0.3995,
+  "loop": false
+ },
+ "Male_LS_B_Laugh01": {
+  "duration": 2.4787,
+  "loop": false
+ },
+ "Male_LS_B_Laugh02": {
+  "duration": 1.6533,
+  "loop": false
+ },
+ "Male_Laugh02": {
+  "duration": 0.9019,
+  "loop": false
+ },
+ "Male_Laugh03": {
+  "duration": 1.2874,
+  "loop": false
+ },
+ "Menu_Click13": {
+  "duration": 0.2327,
+  "loop": false
+ },
+ "Menu_Click14": {
+  "duration": 0.3616,
+  "loop": false
+ },
+ "Pickup_Ammo01": {
+  "duration": 0.4734,
+  "loop": false
+ },
+ "Pickup_Armour01": {
+  "duration": 1.512,
+  "loop": false
+ },
+ "Pickup_Misc09": {
+  "duration": 1.5572,
+  "loop": false
+ },
+ "RocketLauncher_Shot37": {
+  "duration": 1.2864,
+  "loop": false
+ },
+ "Rocket_Missile_Loop20": {
+  "duration": 0.642,
+  "loop": true,
+  "loopEnd": 0.642,
+  "loopStart": 0.0
+ },
+ "Scifi_Beep_NoAmmo_Error1": {
+  "duration": 0.2951,
+  "loop": false
+ },
+ "Scifi_DomeShield_Loop2": {
+  "duration": 1.8522,
+  "loop": true,
+  "loopEnd": 1.8522,
+  "loopStart": 0.0
+ },
+ "Servo_StuddedTiresEngage_300ms_vol200": {
+  "duration": 0.3145,
+  "loop": false
+ },
+ "Servo_Zoom_Loop01": {
+  "duration": 1.3808,
+  "loop": false
+ },
+ "Servo_Zoom_Loop02": {
+  "duration": 0.6527,
+  "loop": false
+ },
+ "Silence": {
+  "duration": 0.1,
+  "loop": false
+ },
+ "Water_CaveDripLoop2": {
+  "duration": 4.2144,
+  "loop": true,
+  "loopEnd": 4.21442,
+  "loopStart": 0.0
+ },
+ "Wind_Loop05_p4dB": {
+  "duration": 3.5168,
+  "loop": true,
+  "loopEnd": 3.51676,
+  "loopStart": 0.0
+ }
+}

@@ -1,0 +1,43 @@
+// Bot Animation Definition
+//  name                    loop  startTime   endTime  playRate  timeOffset  blendTime
+
+MB_Idle_Rest_004       1      0   1000   1.0      0    500
+MB_Idle_Chat_004       1      0   6166   1.0      0    500
+MB_Idle_Ready_002      1      0   1000   1.0      0    500
+MB_TurnL_005           0      0    666   1.0      0    200
+MB_TurnR_005           0      0    666   1.0      0    200
+MB_RunF_001            1      0    666   1.0      0    500
+MB_RunB_001            1      0    566   1.0      0    500
+MB_RunL_003            1      0    600   1.0      0    500
+MB_RunR_001            1      0    566   1.0      0    500
+MB_RunF_Fire_002       1      0    600   1.0      0    200
+MB_RunB_Fire_002       1      0    533   1.0      0    200
+MB_RunL_Fire_002       1      0    600   1.0      0    200
+MB_RunR_Fire_002       1      0    566   1.0      0    200
+MB_Jump_Run_001        0      0   1500   2.4      0    100
+MB_Jump_Stand_002      0      0   1000   1.0      0    100
+MB_Biggun_Aimed_003    1      0    466   1.0      0    200
+MB_Biggun_Burst_002    1      0    133   1.0      0    200
+MB_Rifle_Aimed_002     1      0    500   1.0      0    200
+MB_Rifle_Burst_002     1      0    133   1.0      0    200
+MB_HitF_002            0      0     66   0.2      0    500
+MB_HitB_002            0      0     66   0.2      0    500
+MB_HitL_002            0      0     66   0.2      0    500
+MB_HitR_002            0      0     66   0.2      0    500
+MB_DeathF_001          6      0   1866   1.0      0    500
+MB_DeathB_001          6      0   2500   1.0      0    500
+MB_DeathL_001          6      0   2033   1.0      0    500
+MB_DeathR_001          6      0   2633   1.0      0    500
+MB_Gesture_001         0      0   2666   1.0      0    500
+
+END
+
+NOTES:
+startTime, endTime should not reflect playRate (raw time)
+
+Biggun is weapon held low
+Rifle  is weapon held high
+Aimed  is slower with bigger recoil
+Burst  is fast (looping)
+missile launch should occur at first frame of weapon anims
+ - each anim starts with recoil

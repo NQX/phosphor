@@ -1,0 +1,5 @@
+Driver: NVIDIA Corporation NVIDIA GeForce 8800 GTS 512  8.15.11.8585
+Display: 1920 x 1200 32 bit color		Viewport: 800x600
+Depthbuffer: [16, 24]				Colorbuffer: [16, 32]
+Texture Units: 8						Max Texture Size: [8192, 8192]
+Texture Formats: [#rgba8888, #rgba8880, #rgba5650, #rgba5551, #rgba5550, #rgba4444]

@@ -1,0 +1,23 @@
+Game engine, design, effects, sounds, interface by Nick Kang, www.rasterwerks.com
+
+Characters, weapons by Asorson Studios, www.asorsonstudios.com
+	Art Direction: Erik Asorson
+	3D Modeling: Erik Asorson
+	Conceptual Design: Michael Corriero
+	Texturing: Benoit Regimbal
+	3D Animation: Rod Stafford
+
+Enhancer Xtra by Mark Andrade, www.director-xtras.com
+
+"DM Acheron Bluffs"
+	Design, modeling, textures: Nick Kang, www.rasterwerks.com
+	Sci-Fi Textures: Vincent Foster, www.gamebeep.com
+
+
+Phosphor ¬© 2009 Rasterwerks LLC. All rights reserved.
+
+
+
+
+
+public build: phosphor_beta2_040.dir 2/20/2015 10:10 PM

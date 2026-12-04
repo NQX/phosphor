@@ -1,0 +1,7 @@
+Activate
+Use Item
+Next Item
+Previous Item
+Talk
+Taunt
+Console

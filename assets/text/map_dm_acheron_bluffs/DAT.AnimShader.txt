@@ -1,0 +1,29 @@
+// AnimShader Definition
+// map: DM Acheron Bluffs
+
+// name \ model \ shader index \ type \ min \ max \ interval 
+
+END
+
+// video monitor static
+VideoStatic \ MAPSTC_02 \ 1 \ #UV_RANDOM \ vector(0.0, 0.0, 0) \ vector(0.5, 0.5, 0) \ 0.0
+
+END
+// jumppad lights red
+JumpPad_Red \ MAP_15_F_815-FACES01  \ 1 \ #FADE_UP_DOWN \ 30 \ 80 \ 1.75
+// jumppad lights blue
+JumpPad_Blue \ MAP_29_F_624-FACES01 \ 1 \ #FADE_UP_DOWN \ 30 \ 80 \ 1.75
+// jumppad center
+JumpPadCenter \ JumpPad_1           \ 1 \ #FADE_UP_DOWN \ 30 \ 80 \ 1.75
+
+// clouds
+ScrollCloud \ Cloud \ 1 \ #UV_SHIFT \ vector(0.024, 0.004, 0) \ 0 \ 0
+
+// weapon - pulse rifle
+PulseRifle \ PulseRifle \ 2 \ #UV_PINGPONG \ vector(0.0, -0.44, 0) \ vector(0.0, 0.34, 0) \ 1.0
+//PulseRifleTop \ PulseRifle \ 3 \ #UV_PINGPONG \ vector(0.0, -0.44, 0) \ vector(0.0, 0.34, 0) \ 0.5
+PulseRifleTop \ PulseRifle \ 3 \ #UV_SHIFT \ vector(0.0, 2.0, 0) \ 0 \ 0
+
+
+
+END

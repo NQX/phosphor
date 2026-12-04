@@ -1,0 +1,44 @@
+// Mover Definition
+// map: DM Acheron Bluffs
+
+// name \ model \ type \ scale \ positionlist \ rotationlist \ waitlist \ moveintervallist \ triggeredwait
+
+_stream_lift
+map_dm_cliffs_153_mo
+#lift
+1.0
+[vector( -488.98, -539.85, -1800.00 ), vector( -488.98, -46.56, -1800.00 ), vector( -488.98, -461.85, -1800.00 )]
+[vector(0,0,0)]
+[#TOUCH, 2, #KILL]
+[4, 0.8455, 0.1545]
+0.75
+
+END
+
+// west lift
+WestLift
+ra-akuma-csp_elevator_br_003
+#LIFT
+53
+[vector(-1152, -304, 10 ), vector(-1152, 201, 10 ), vector(-1152, -226, 10 )]
+[vector(0,0,0)]
+[#TOUCH, 2, #KILL]
+[4, 0.8455, 0.1545]
+0.75
+
+// east lift
+EastLift
+ra-akuma-csp_elevator_br_003
+#LIFT
+53
+[vector(1152, -304, 10 ), vector(1152, 201, 10 ), vector(1152, -226, 10 )]
+[vector(0,0,0)]
+[#TOUCH, 2, #KILL]
+[4, 0.8455, 0.1545]
+0.75
+
+END
+
+// distance of lift travel: 201 - -304 = 505
+// kill height: -304 + 78 = -226
+// percentage: 78 / 505 = 0.1545, 1 - 0.1545 = 0.8455

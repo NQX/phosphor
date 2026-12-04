@@ -1,0 +1,162 @@
+// Map Objects Definition
+// map: DM Acheron Bluffs
+
+// name \ membername \ position \ rotation \ scale 
+// type \ \ \ \
+// snd1 \ snd2 \ \ \
+
+//#switch \ animtype \ subobj \ velocity \ interval
+//#switch \ animtype \ shaderidx \ velocity \ interval
+
+// light objects (7)
+_light_bunker \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_light_fan_room \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_light_tube \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_light_passage_lrg \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_light_passage_sml \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_light_ramp_room_lrg \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_light_sml_blue \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_light_sml_red \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+
+// lamp objects (2)
+_lamp_straight \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_lamp_bent \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+
+// light boxes (4)
+_lightbox_passage_lrg \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_lightbox_ramp \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_lightbox_fan_room \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_lightbox_tube \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_lightbox_lamp_bent \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+
+
+// other static objects (14)
+_bunker_radar \ map_dm_cliffs_153_mo \ vector(-2140, 685, 515) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_jumppads \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+//_tube_pipe \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+//#static \ \ \ \
+//null \ \ \ \
+_fan_cross \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_fan_assembly \ map_dm_cliffs_153_mo \ vector(0, 564, 300) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_stream_lift_rail \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_stream_bridge \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_water_plane \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_water_fall \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+
+_fan_railing01 \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_fan_railing02 \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_fan_railing03 \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_fan_railing04 \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_fan_railing05 \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_fan_railing06 \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+
+// barriers (2)
+_BAR_group \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+_BAR_sloped_ceilings \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+
+// visual barriers (1)
+_BLACK \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+
+// contact surfaces (1)
+_WTR_water_plane \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+
+// volumes (1)
+_DMG_canyon \ map_dm_cliffs_153_mo \ vector(0,0,0) \ vector(0,0,0) \ 1.0 
+#static \ \ \ \
+null \ \ \ \
+
+END
+
+
+// upper north end monitor
+N_Monitor \ monitorB_010 \ vector( 1310.00, 280.00, -1070.00 ) ) \ vector(8,90,0) \ 2.4
+#static \ \ \ \
+null \ \ \ \
+
+N_Monitor_Switch \ switch_002 \ vector( 1302.00, 38.00, -1020.00 ) \ vector(0,90,0) \ 0.6
+#switch \ #rotate \ 2 \ vector(30,0,0) \ 0.5
+Menu_Click13 \ Menu_Click14 \ \ \
+
+N_Channel_Switch \ bcpanel_007 \ vector( 1302.00, 45.00, -1090.00 ) \ vector(0,90,0) \ 2.8
+#switch \ #uvtrans \ 2 \ vector(0,0.0872,0) \ 0.0
+Beep_TextScroll4_vol2X \ \ \ \
+
+// video static source
+VideoStatic \ VideoStatic \ vector( 0, -1000, 0 ) ) \ vector(0,0,0) \ 1.0
+#static \ \ \ \
+null \ \ \ \
+
+
+//S_Monitor_Switch \ switch_002 \ vector( -225, 245.0, 1290.89 ) \ vector(0,180,0) \ 0.6
+//#switch \ #rotate \ 2 \ vector(30,0,0) \ 0.5 \ 2
+//S_Channel_Switch \ bcpanel_007 \ vector( -260, 253.0, 1290.89  ) \ vector(0,180,0) \ 2.8
+//#switch \ #uvtrans \ 2 \ vector(0,0.0872,0) \ 0.0
+
+END
+

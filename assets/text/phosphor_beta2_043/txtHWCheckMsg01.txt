@@ -1,0 +1,11 @@
+ACTIVE 3D RENDERER: directX7_0 (hardware)
+
+Video Hardware:
+Vendor:  NVIDIA Corporation
+Model:   NVIDIA GeForce FX 5900
+Version: 6.14.10.6177
+
+
+The active 3D renderer is suitable for your video hardware.
+
+To change the active 3D renderer, right-click (option-click in MacOS) anywhere on the screen, go to 3D Renderer, and select one of the hardware modes listed.

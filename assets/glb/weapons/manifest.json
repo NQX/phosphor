@@ -1,0 +1,481 @@
+{
+ "CH_FX_Grzeb4_00_sat50": {
+  "alpha": "CH_FX_Grzeb4_00_sat50_alpha.png",
+  "img": "CH_FX_Grzeb4_00_sat50.jpg"
+ },
+ "CH_FX_Grzeb7_00_s50": {
+  "alpha": "CH_FX_Grzeb7_00_s50_alpha.png",
+  "img": "CH_FX_Grzeb7_00_s50.jpg"
+ },
+ "Corona.3": {
+  "alpha": "Corona.3_alpha.png",
+  "img": "Corona.3.jpg"
+ },
+ "Exp2_b00": {
+  "alpha": "Exp2_b00_alpha.png",
+  "img": "Exp2_b00.jpg"
+ },
+ "Exp2_b01": {
+  "alpha": "Exp2_b01_alpha.png",
+  "img": "Exp2_b01.jpg"
+ },
+ "Exp2_b02": {
+  "alpha": "Exp2_b02_alpha.png",
+  "img": "Exp2_b02.jpg"
+ },
+ "Exp2_b03": {
+  "alpha": "Exp2_b03_alpha.png",
+  "img": "Exp2_b03.jpg"
+ },
+ "Exp2_b04": {
+  "alpha": "Exp2_b04_alpha.png",
+  "img": "Exp2_b04.jpg"
+ },
+ "Exp2_b05": {
+  "alpha": "Exp2_b05_alpha.png",
+  "img": "Exp2_b05.jpg"
+ },
+ "Exp2_b06": {
+  "alpha": "Exp2_b06_alpha.png",
+  "img": "Exp2_b06.jpg"
+ },
+ "Exp2_b07": {
+  "alpha": "Exp2_b07_alpha.png",
+  "img": "Exp2_b07.jpg"
+ },
+ "Exp2_b08": {
+  "alpha": "Exp2_b08_alpha.png",
+  "img": "Exp2_b08.jpg"
+ },
+ "Exp2_b09": {
+  "alpha": "Exp2_b09_alpha.png",
+  "img": "Exp2_b09.jpg"
+ },
+ "Exp2_b10": {
+  "alpha": "Exp2_b10_alpha.png",
+  "img": "Exp2_b10.jpg"
+ },
+ "Exp2_b11": {
+  "alpha": "Exp2_b11_alpha.png",
+  "img": "Exp2_b11.jpg"
+ },
+ "Exp2_b12": {
+  "alpha": "Exp2_b12_alpha.png",
+  "img": "Exp2_b12.jpg"
+ },
+ "Exp2_b13": {
+  "alpha": "Exp2_b13_alpha.png",
+  "img": "Exp2_b13.jpg"
+ },
+ "Exp2_b14": {
+  "alpha": "Exp2_b14_alpha.png",
+  "img": "Exp2_b14.jpg"
+ },
+ "Exp2_b15": {
+  "alpha": "Exp2_b15_alpha.png",
+  "img": "Exp2_b15.jpg"
+ },
+ "Exp2_b16": {
+  "alpha": "Exp2_b16_alpha.png",
+  "img": "Exp2_b16.jpg"
+ },
+ "Exp2_b17": {
+  "img": "Exp2_b17.png"
+ },
+ "Exp3_c00": {
+  "alpha": "Exp3_c00_alpha.png",
+  "img": "Exp3_c00.jpg"
+ },
+ "Exp3_c01": {
+  "alpha": "Exp3_c01_alpha.png",
+  "img": "Exp3_c01.jpg"
+ },
+ "Exp3_c02": {
+  "alpha": "Exp3_c02_alpha.png",
+  "img": "Exp3_c02.jpg"
+ },
+ "Exp3_c03": {
+  "alpha": "Exp3_c03_alpha.png",
+  "img": "Exp3_c03.jpg"
+ },
+ "Exp3_c04": {
+  "alpha": "Exp3_c04_alpha.png",
+  "img": "Exp3_c04.jpg"
+ },
+ "Exp3_c05": {
+  "alpha": "Exp3_c05_alpha.png",
+  "img": "Exp3_c05.jpg"
+ },
+ "Exp3_c06": {
+  "alpha": "Exp3_c06_alpha.png",
+  "img": "Exp3_c06.jpg"
+ },
+ "Exp3_c07": {
+  "alpha": "Exp3_c07_alpha.png",
+  "img": "Exp3_c07.jpg"
+ },
+ "Exp3_c08": {
+  "alpha": "Exp3_c08_alpha.png",
+  "img": "Exp3_c08.jpg"
+ },
+ "Flarel~6": {
+  "alpha": "Flarel_6_alpha.png",
+  "img": "Flarel_6.jpg"
+ },
+ "Impact_a_s50_00": {
+  "alpha": "Impact_a_s50_00_alpha.png",
+  "img": "Impact_a_s50_00.jpg"
+ },
+ "Impact_a_s50_01": {
+  "alpha": "Impact_a_s50_01_alpha.png",
+  "img": "Impact_a_s50_01.jpg"
+ },
+ "Impact_a_s50_02": {
+  "alpha": "Impact_a_s50_02_alpha.png",
+  "img": "Impact_a_s50_02.jpg"
+ },
+ "Impact_a_s50_03": {
+  "alpha": "Impact_a_s50_03_alpha.png",
+  "img": "Impact_a_s50_03.jpg"
+ },
+ "Impact_a_s50_04": {
+  "alpha": "Impact_a_s50_04_alpha.png",
+  "img": "Impact_a_s50_04.jpg"
+ },
+ "NP_AmbushPoint": {
+  "img": "NP_AmbushPoint.png"
+ },
+ "NP_BlockedPath": {
+  "img": "NP_BlockedPath.png"
+ },
+ "NP_InventorySpot": {
+  "img": "NP_InventorySpot.png"
+ },
+ "NP_JumpSpot": {
+  "img": "NP_JumpSpot.png"
+ },
+ "NP_LiftCenter": {
+  "img": "NP_LiftCenter.png"
+ },
+ "NP_NavTarget": {
+  "img": "NP_NavTarget.png"
+ },
+ "NP_PathNode": {
+  "img": "NP_PathNode.png"
+ },
+ "NP_PlayerStart": {
+  "img": "NP_PlayerStart.png"
+ },
+ "NP_Teleporter": {
+  "img": "NP_Teleporter.png"
+ },
+ "Settings_Controls_InputBoxBorder4": {
+  "img": "Settings_Controls_InputBoxBorder4.png"
+ },
+ "Shadow_64_feather4": {
+  "alpha": "Shadow_64_feather4_alpha.png",
+  "img": "Shadow_64_feather4.jpg"
+ },
+ "armorpanel_003_50": {
+  "img": "armorpanel_003_50.png"
+ },
+ "bloodA_tw256_00": {
+  "alpha": "bloodA_tw256_00_alpha.png",
+  "img": "bloodA_tw256_00.jpg"
+ },
+ "bloodD_tw128_00": {
+  "alpha": "bloodD_tw128_00_alpha.png",
+  "img": "bloodD_tw128_00.jpg"
+ },
+ "bloodF_tw128_00": {
+  "alpha": "bloodF_tw128_00_alpha.png",
+  "img": "bloodF_tw128_00.jpg"
+ },
+ "blooddecalA_tw128_00": {
+  "alpha": "blooddecalA_tw128_00_alpha.png",
+  "img": "blooddecalA_tw128_00.jpg"
+ },
+ "blooddecalB_tw128_00": {
+  "alpha": "blooddecalB_tw128_00_alpha.png",
+  "img": "blooddecalB_tw128_00.jpg"
+ },
+ "blooddecalC_tw128_00": {
+  "alpha": "blooddecalC_tw128_00_alpha.png",
+  "img": "blooddecalC_tw128_00.jpg"
+ },
+ "blooddecalC_tw128_PS03": {
+  "img": "blooddecalC_tw128_PS03.png"
+ },
+ "bmp8x8_YELLOW": {
+  "img": "bmp8x8_YELLOW.png"
+ },
+ "bmpCorner": {
+  "img": "bmpCorner.png"
+ },
+ "btn_128x32_002_hi": {
+  "img": "btn_128x32_002_hi.png"
+ },
+ "bullethole1": {
+  "alpha": "bullethole1_alpha.png",
+  "img": "bullethole1.jpg"
+ },
+ "burnmark1": {
+  "alpha": "burnmark1_alpha.png",
+  "img": "burnmark1.jpg"
+ },
+ "burnmark3": {
+  "alpha": "burnmark3_alpha.png",
+  "img": "burnmark3.jpg"
+ },
+ "ceramic_mrk_a80": {
+  "alpha": "ceramic_mrk_a80_alpha.png",
+  "img": "ceramic_mrk_a80.jpg"
+ },
+ "chat_icon_04": {
+  "img": "chat_icon_04.png"
+ },
+ "clear_8x8": {
+  "img": "clear_8x8.png"
+ },
+ "crosshair_machine": {
+  "alpha": "crosshair_machine_alpha.png",
+  "img": "crosshair_machine.jpg"
+ },
+ "crosshair_none": {
+  "img": "crosshair_none.png"
+ },
+ "crosshair_pulse": {
+  "alpha": "crosshair_pulse_alpha.png",
+  "img": "crosshair_pulse.jpg"
+ },
+ "crosshair_rifle": {
+  "alpha": "crosshair_rifle_alpha.png",
+  "img": "crosshair_rifle.jpg"
+ },
+ "crosshair_rifle_zoom": {
+  "alpha": "crosshair_rifle_zoom_alpha.png",
+  "img": "crosshair_rifle_zoom.jpg"
+ },
+ "crosshair_rocket": {
+  "alpha": "crosshair_rocket_alpha.png",
+  "img": "crosshair_rocket.jpg"
+ },
+ "editor_bg_016": {
+  "img": "editor_bg_016.png"
+ },
+ "editor_bg_016_hi": {
+  "img": "editor_bg_016_hi.png"
+ },
+ "flare2": {
+  "alpha": "flare2_alpha.png",
+  "img": "flare2.jpg"
+ },
+ "menu_composite_02_multiplayer": {
+  "alpha": "menu_composite_02_multiplayer_alpha.png",
+  "img": "menu_composite_02_multiplayer.jpg"
+ },
+ "menu_composite_02_normal": {
+  "alpha": "menu_composite_02_normal_alpha.png",
+  "img": "menu_composite_02_normal.jpg"
+ },
+ "mf_de_fpv00_00": {
+  "alpha": "mf_de_fpv00_00_alpha.png",
+  "img": "mf_de_fpv00_00.jpg"
+ },
+ "mp3player_001_hi": {
+  "img": "mp3player_001_hi.png"
+ },
+ "mp3player_001_indicator": {
+  "img": "mp3player_001_indicator.png"
+ },
+ "mp3player_002_bg": {
+  "alpha": "mp3player_002_bg_alpha.png",
+  "img": "mp3player_002_bg.jpg"
+ },
+ "msgboxpanel_003": {
+  "alpha": "msgboxpanel_003_alpha.png",
+  "img": "msgboxpanel_003.jpg"
+ },
+ "msgstatus_001": {
+  "alpha": "msgstatus_001_alpha.png",
+  "img": "msgstatus_001.jpg"
+ },
+ "rcw_reticle_256_002_512x256": {
+  "alpha": "rcw_reticle_256_002_512x256_alpha.png",
+  "img": "rcw_reticle_256_002_512x256.jpg"
+ },
+ "rcw_reticle_2x2": {
+  "img": "rcw_reticle_2x2.png"
+ },
+ "rock_concert2_b100_s3_s50": {
+  "alpha": "rock_concert2_b100_s3_s50_alpha.png",
+  "img": "rock_concert2_b100_s3_s50.jpg"
+ },
+ "rock_concert2_b120_s2_s25": {
+  "alpha": "rock_concert2_b120_s2_s25_alpha.png",
+  "img": "rock_concert2_b120_s2_s25.jpg"
+ },
+ "scoreboardpanel_001": {
+  "alpha": "scoreboardpanel_001_alpha.png",
+  "img": "scoreboardpanel_001.jpg"
+ },
+ "smokepuff": {
+  "alpha": "smokepuff_alpha.png",
+  "img": "smokepuff.jpg"
+ },
+ "speaker_icon_hi": {
+  "img": "speaker_icon_hi.png"
+ },
+ "speaker_icon_level0": {
+  "alpha": "speaker_icon_level0_alpha.png",
+  "img": "speaker_icon_level0.jpg"
+ },
+ "speaker_icon_level1": {
+  "alpha": "speaker_icon_level1_alpha.png",
+  "img": "speaker_icon_level1.jpg"
+ },
+ "speaker_icon_level2": {
+  "alpha": "speaker_icon_level2_alpha.png",
+  "img": "speaker_icon_level2.jpg"
+ },
+ "speaker_icon_level3": {
+  "img": "speaker_icon_level3.png"
+ },
+ "speaker_mute": {
+  "alpha": "speaker_mute_alpha.png",
+  "img": "speaker_mute.jpg"
+ },
+ "stone_gib2": {
+  "alpha": "stone_gib2_alpha.png",
+  "img": "stone_gib2.jpg"
+ },
+ "sun02": {
+  "alpha": "sun02_alpha.png",
+  "img": "sun02.jpg"
+ },
+ "sun03": {
+  "alpha": "sun03_alpha.png",
+  "img": "sun03.jpg"
+ },
+ "sun04": {
+  "alpha": "sun04_alpha.png",
+  "img": "sun04.jpg"
+ },
+ "sun05": {
+  "img": "sun05.png"
+ },
+ "sun06": {
+  "img": "sun06.png"
+ },
+ "sun_haze01_00000": {
+  "alpha": "sun_haze01_00000_alpha.png",
+  "img": "sun_haze01_00000.jpg"
+ },
+ "triparticle": {
+  "alpha": "triparticle_alpha.png",
+  "img": "triparticle.jpg"
+ },
+ "us1_a05": {
+  "alpha": "us1_a05_alpha.png",
+  "img": "us1_a05.jpg"
+ },
+ "we_b00": {
+  "alpha": "we_b00_alpha.png",
+  "img": "we_b00.jpg"
+ },
+ "we_b01": {
+  "alpha": "we_b01_alpha.png",
+  "img": "we_b01.jpg"
+ },
+ "we_b02": {
+  "alpha": "we_b02_alpha.png",
+  "img": "we_b02.jpg"
+ },
+ "we_b03": {
+  "alpha": "we_b03_alpha.png",
+  "img": "we_b03.jpg"
+ },
+ "we_b04": {
+  "alpha": "we_b04_alpha.png",
+  "img": "we_b04.jpg"
+ },
+ "we_b05": {
+  "alpha": "we_b05_alpha.png",
+  "img": "we_b05.jpg"
+ },
+ "we_b06": {
+  "alpha": "we_b06_alpha.png",
+  "img": "we_b06.jpg"
+ },
+ "we_b07": {
+  "alpha": "we_b07_alpha.png",
+  "img": "we_b07.jpg"
+ },
+ "we_b08": {
+  "alpha": "we_b08_alpha.png",
+  "img": "we_b08.jpg"
+ },
+ "we_b09": {
+  "alpha": "we_b09_alpha.png",
+  "img": "we_b09.jpg"
+ },
+ "we_b10": {
+  "alpha": "we_b10_alpha.png",
+  "img": "we_b10.jpg"
+ },
+ "we_b11": {
+  "alpha": "we_b11_alpha.png",
+  "img": "we_b11.jpg"
+ },
+ "we_b12": {
+  "alpha": "we_b12_alpha.png",
+  "img": "we_b12.jpg"
+ },
+ "we_b13": {
+  "alpha": "we_b13_alpha.png",
+  "img": "we_b13.jpg"
+ },
+ "we_b14": {
+  "alpha": "we_b14_alpha.png",
+  "img": "we_b14.jpg"
+ },
+ "we_b15": {
+  "alpha": "we_b15_alpha.png",
+  "img": "we_b15.jpg"
+ },
+ "we_b16": {
+  "alpha": "we_b16_alpha.png",
+  "img": "we_b16.jpg"
+ },
+ "we_b17": {
+  "alpha": "we_b17_alpha.png",
+  "img": "we_b17.jpg"
+ },
+ "weaponpanel_002_names_01": {
+  "alpha": "weaponpanel_002_names_01_alpha.png",
+  "img": "weaponpanel_002_names_01.jpg"
+ },
+ "weaponpanel_002_names_02": {
+  "alpha": "weaponpanel_002_names_02_alpha.png",
+  "img": "weaponpanel_002_names_02.jpg"
+ },
+ "weaponpanel_002_names_03": {
+  "alpha": "weaponpanel_002_names_03_alpha.png",
+  "img": "weaponpanel_002_names_03.jpg"
+ },
+ "weaponpanel_002_names_04": {
+  "alpha": "weaponpanel_002_names_04_alpha.png",
+  "img": "weaponpanel_002_names_04.jpg"
+ },
+ "weaponpanel_002_names_05": {
+  "alpha": "weaponpanel_002_names_05_alpha.png",
+  "img": "weaponpanel_002_names_05.jpg"
+ },
+ "weaponpanel_002_numerals_14pt": {
+  "img": "weaponpanel_002_numerals_14pt.png"
+ },
+ "weaponpanel_003_50": {
+  "alpha": "weaponpanel_003_50_alpha.png",
+  "img": "weaponpanel_003_50.jpg"
+ }
+}

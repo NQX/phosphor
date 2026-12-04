@@ -1,0 +1,22 @@
+Phosphor Beta 2
+Shockwave3D First-Person Shooter
+
+
+Press ESC or P
+    to pause and release mouse cursor 
+Press ~ (tilde)
+    to access command console
+
+W forward		 S backward
+A left			 D right
+SPACE jump	 C crouch   
+ 
+MOUSE look/turn + fire/zoom
+ 
+F next weapon	 G previous weapon
+ 
+1 none			 2 pulse gun      
+3 machine gun	 4 rocket launcher
+5 sniper rifle
+ 
+E activate    ENTER talk    BACK score

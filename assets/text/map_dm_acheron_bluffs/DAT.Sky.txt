@@ -1,0 +1,23 @@
+// Sky Definition
+// map: DM Acheron Bluffs
+
+// fog (must define all attributes even if unused because 1st line defines max line length)
+// enable \ color \ decay \ near \ far
+
+#OFF \ rgb("AAAAAA") \ #LINEAR \ 1200 \ 4000 \ null \ null \ null
+// was 533, 3733
+
+// ccamera.SetFOG(#ON, rgb(130,120,150)*.6, #LINEAR, 800, 5400)
+
+// sky components
+// name \ member \ type \ sbnode \ position \ rotation \ size \ color
+Sunset \ atmSunset_v_12c \ #SKYBOX \ 1 \ vector(0,0,0) \ vector(0,0,0) \ 32000 \ rgb(255,255,255)
+Proxy \ null \ #SKYBOX \ 0 \ vector(0,0,0) \ vector(0,0,0) \ 32001 \ rgb(255,255,255)
+
+END
+
+//unused
+Sun \ sun_disc01_00000 \ #SPRITE \ 1 \ vector( -274.3, 1260.0, 191.6 ) \ vector(0,0,0) \ 800 \ rgb(255,255,255)
+Cloud \ Tx_Sky_Clear_ALPHA \ #PLANE \ 1 \ vector(0,1400,0) \ vector(-90,0,0) \ 5000 \ rgb(255,255,255)
+BlueSky \ null \ #PLANE \ 1 \ vector(0,1450,0) \ vector(-90,0,0) \ 5000 \ rgb("#567FC2")
+SkyProxy \ null \ #PLANE \  0 \ vector(0,2000,0) \ vector(-90,0,0) \ 10000 \ rgb("#DDDDDD")
