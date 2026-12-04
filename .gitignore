@@ -1,0 +1,8 @@
+# original game files and everything extracted from them (not for a public repo)
+decompiled/
+game-data/
+assets/
+
+node_modules/
+dist/
+.DS_Store
