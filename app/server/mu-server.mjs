@@ -17,11 +17,12 @@
 // not renewed for 25 s go. One change: a host's entry is filed under the public IP this server sees for it (the
 // original took the host's own word for its HD_IP), so nobody can replace another host's entry.
 //
-// Run:  node server/mu-server.mjs   (PORT, default 5200; TRUST_PROXY=1 behind a reverse proxy that sets X-Forwarded-For)
+// Run:  node server/mu-server.mjs   (PORT, default 5200; HOST; TRUST_PROXY=1 behind a reverse proxy that sets X-Forwarded-For)
 import http from 'node:http';
 import { WebSocketServer } from 'ws';
 
 const PORT = Number(process.env.PORT ?? 5200);
+const HOST = process.env.HOST; // e.g. 127.0.0.1 behind a reverse proxy (default: all interfaces)
 const TRUST_PROXY = process.env.TRUST_PROXY === '1';
 // limits (setNetBufferLimits(16 KB, 16 KB, 100) in the original)
 const MAX_MSG_BYTES = 16 * 1024;
@@ -246,4 +247,4 @@ setInterval(() => {
   for (const [ip, h] of glGlobalHostData) if (now - h[HD.TIMEINFO][1] > HOST_DATA_LIFESPAN_MS) { console.log(`Remove: "${h[HD.NAME]}" : ${ip}, ${lobbyTime()}`); glGlobalHostData.delete(ip); }
 }, PURGE_INTERVAL_MS).unref();
 
-server.listen(PORT, () => console.log(`phosphor mu-server on :${PORT} (ws /mu, /script/sv_remote_addr*.asp)`));
+server.listen(PORT, HOST, () => console.log(`phosphor mu-server on :${PORT} (ws /mu, /script/sv_remote_addr*.asp)`));
