@@ -57,8 +57,10 @@ let moverSndChannel = 0;
 let items: ItemSys | undefined, gameHud: Hud | undefined;
 // C_Player plHealth / plHealthMax: [1] health, [2] armor
 const health = [0, 100, 0], healthMax = [0, 100, 100];
-// cGame / cPlayer settings, set by C_Config.ApplySettings (the settings menu); ?bots=0..7 and ?skill=1..5 override them (port, for tests)
+// cGame / cPlayer settings, set by C_Config.ApplySettings (the settings menu); with ?debug=1, ?bots=0..7 and ?skill=1..5 override them (port, for tests)
 const qs = new URLSearchParams(location.search);
+/** ?debug=1: the port's own development aids (debug HUD, keys V fly / R next spawn / H HUD, ?bots ?skill ?weapon ?spawn); off by default (not in the original) */
+const DEBUG = qs.get('debug') === '1';
 const cGame = { botCount: 3, botSkill: 5, botClass: 1, fragLimit: 10, timeLimit: 15, playerTags: true, spectator: false, multiplayer: false };
 /** F_Main.pMultiPlayerPauseFlag: the pause of a network game, where the game goes on (#Run / #EndMatch) and only the own input stops */
 let mpPause = false;
@@ -339,7 +341,7 @@ addEventListener('keydown', e => {
   if (n && n === keyBind[26] && !talkFlag && !mpPause && gameState === 'LIVE' && player.state === 'GROUND' && player.speed2D === 0 && gameMs - tauntTime > 2000) {
     network?.cmd('TAUNT', playerEnt.netID); sound?.play('local', 'actor', playerClass, 'TAUNT', null); tauntTime = gameMs;
   }
-  if (mainState !== 'Run' || talkFlag || mpPause) return;
+  if (mainState !== 'Run' || talkFlag || mpPause || !DEBUG) return;
   if (e.code === 'KeyV' && player) { fly = !fly; if (!fly) spawnAt(camera.position, playerCamRot()); }
   if (e.code === 'KeyH') debugHud = !debugHud;
   if (e.code === 'KeyR' && player) { spawnIdx = (spawnIdx + 1) % SPAWNS.length; spawnAt(SPAWNS[spawnIdx].pos, SPAWNS[spawnIdx].yaw); }
@@ -402,7 +404,7 @@ addEventListener('resize', () => {
 
 // player mode: C_Input mouse deltas, scaled like C_Config (MouseSensitivity 2.50 * 0.04 deg per pixel)
 const STEP = 1 / 60, prevView = new THREE.Vector3(); let acc = 0;
-let fly = !player, spawnIdx = 0, mouseX = 0, mouseY = 0, dmgTimer = 0, debugHud = true;
+let fly = !player, spawnIdx = 0, mouseX = 0, mouseY = 0, dmgTimer = 0, debugHud = DEBUG;
 // C_Player game state: #Spawn for plGameStateInterval[#Spawn] = 2 s, then #LIVE and the spawn weapon (C_Game.GetRandomWeapon, ?weapon=2..5)
 let gameState: 'INACTIVE' | 'SPAWN' | 'LIVE' | 'DEAD' | 'SPECTATOR' = 'SPAWN', spawnTimer = 0, spawnWeapon = 2;
 // C_Player.Hit / #DEAD: pbHitDisabled, the view collapse, cGame.plGameStateInterval[#deathTotal] = 2 + 1 + 2 s
@@ -789,7 +791,7 @@ const getBotClass = (i: number) => (cGame.botClass - 1 + i) % 3 || 3;
  *  EnforceNetworkGame, StartMatch */
 async function startGame() {
   if (!botGame || !sound || !server || !network) return;
-  const count = Number(qs.get('bots') ?? cGame.botCount), skill = Number(qs.get('skill') ?? cGame.botSkill);
+  const count = Number((DEBUG && qs.get('bots')) || cGame.botCount), skill = Number((DEBUG && qs.get('skill')) || cGame.botSkill);
   for (const a of actors) a.dispose();
   actors.length = 0; bots.length = 0;
   playerEnt.displayName = playerName;
@@ -842,7 +844,7 @@ function enforceNetworkGame(mode = network?.pmode ?? 'none') {
   Object.assign(player.cfg.ground, { speed: 400, accel: 2000, friction: 800 }); Object.assign(player.cfg.air, { speed: 400, accel: 200, friction: 0 });
   Object.assign(player.cfg.water, { speed: 200, accel: 2000, friction: 1600 }); player.setJump(950, 360);
 }
-const urlWeapon = Number(new URLSearchParams(location.search).get('weapon'));
+const urlWeapon = DEBUG ? Number(qs.get('weapon')) : 0;
 const stepCamPos = new THREE.Vector3(), stepCamQuat = new THREE.Quaternion(), viewQuat = new THREE.Quaternion();
 const playerView = () => viewQuat.setFromEuler(new THREE.Euler(THREE.MathUtils.degToRad(player!.pitch), THREE.MathUtils.degToRad(player!.yaw),
   THREE.MathUtils.degToRad(gameState === 'DEAD' ? collapseRoll : 0), 'YXZ')); // pvViewRotation = pvRotation (+ pvViewCollapseRot)
@@ -855,11 +857,11 @@ if (player) {
   document.addEventListener('mousemove', e => { if (controls.isLocked) { mouseX += e.movementX; mouseY += e.movementY; } });
   camera.fov = CFG.fov; camera.updateProjectionMatrix();
   // ?spawn=x,y,z,yaw  (yaw in degrees, 180 = looking towards +z), e.g. the waterfall: ?spawn=278,-440,1150,180
-  const sp = new URLSearchParams(location.search).get('spawn')?.split(',').map(Number);
+  const sp = DEBUG ? qs.get('spawn')?.split(',').map(Number) : undefined;
   if (sp && sp.length >= 3 && sp.every(Number.isFinite)) spawnAt(new THREE.Vector3(sp[0], sp[1], sp[2]), sp[3] ?? 0);
   else spawnAtPlayerStart();
 }
-const spawnUrl = () => { const sp = qs.get('spawn')?.split(',').map(Number); return sp && sp.length >= 3 && sp.every(Number.isFinite) ? sp : null; };
+const spawnUrl = () => { const sp = DEBUG ? qs.get('spawn')?.split(',').map(Number) : undefined; return sp && sp.length >= 3 && sp.every(Number.isFinite) ? sp : null; };
 /** C_Bot.Pickup */
 const botOwner = (b: Bot): ItemOwner => ({ get live() { return b.gameState === 'LIVE'; }, get position() { return b.position; }, get netID() { return b.netID; }, pickup: (type, sub, value) => b.pickup(type, sub, value) });
 /** C_NetPlayer.Pickup (cItemSys.NetPickup) */
